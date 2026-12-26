@@ -4,6 +4,14 @@ After Doom and Doom II, I wanted to see Quake III Arena running on the same litt
 
 **[Download Quake III Arena Demo for Fluid U1](https://github.com/AlphaStudioDE/Quake-III-Fluid-U1/releases/tag/v0.1.0-lab)**
 
+## Using the portable Fluid Games launcher
+
+On a compatible development build, open **Fluid Labs → Games → Add game**, select **Quake III Arena**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
+
+Keep demoq3/ even if you also add your own baseq3/ folder. Keep the original `fluid-game.json` and runtime files together. If the folder is missing from Games, check that your Fluid build includes the matching **v0.1.0-lab** profile. Editing the manifest or mixing files from different releases can prevent launch.
+
+**Tested on a Snapmaker U1** — The bundled demo reached the LCD. Retail files still need a separate check. We launched the adapter directly from internal test storage with sound muted and verified Fluid returned after a timed stop. USB selection from the touchscreen and normal controller exit remain to be checked on the integrated build.
+
 ## Play from a USB drive
 
 1. Extract the ZIP and copy the **`Quake III Arena`** folder to the root of your flash drive.
